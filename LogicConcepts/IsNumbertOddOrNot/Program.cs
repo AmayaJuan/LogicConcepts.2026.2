@@ -14,7 +14,6 @@
         {
             Console.WriteLine($"El número {numberInt} es impar.");
         }
-
     }
     catch
     {
