@@ -1,6 +1,6 @@
 ﻿do 
 { 
-    Console.Write("Ingrese un número entero o presione Ctrl+C para salir: ");
+    Console.Write("Ingrese un número entero o presione Ctrl+C para terminar: ");
 
     var numberString = Console.ReadLine();
     try
