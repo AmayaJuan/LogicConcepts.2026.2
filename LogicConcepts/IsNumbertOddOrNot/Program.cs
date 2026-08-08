@@ -1,22 +1,29 @@
-﻿do 
-{ 
-    Console.Write("Ingrese un número entero o presione Ctrl+C para terminar: ");
+﻿using Shared;
 
-    var numberString = Console.ReadLine();
-    try
+var answer = String.Empty;
+var options = new List<String> { "s", "n" };
+
+do
+{
+    var number = ConsoleExtension.GetInt("Ingrese un número entero diferente de cero: ");
+    if (number == 0)
     {
-        var numberInt = int.Parse(numberString!);
-        if (numberInt % 2 == 0)
-        {
-            Console.WriteLine($"El número {numberInt} es par.");
-        }
-        else
-        {
-            Console.WriteLine($"El número {numberInt} es impar.");
-        }
+        continue;
     }
-    catch
+
+    if (number % 2 == 0)
     {
-        Console.WriteLine($"El valor '{numberString}' no es válido. Solo utilice carácteres numéricos. ");
+        Console.WriteLine($"El número {number} es par.");
     }
-} while (true);
+    else
+    {
+        Console.WriteLine($"El número {number} es impar.");
+    }
+    do
+    {
+        answer = ConsoleExtension.GetValidOption("¿Desea continuar? (S/N): ", options);
+    } while (!options.Any(x => x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)));
+
+} while (answer!.Equals("s", StringComparison.CurrentCultureIgnoreCase));
+
+Console.WriteLine("Game Over");
