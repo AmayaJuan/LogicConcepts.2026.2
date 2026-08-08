@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "IsNumbertOddOrNot": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
