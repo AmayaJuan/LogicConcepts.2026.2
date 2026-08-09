@@ -14,6 +14,9 @@
   <Folder Name="/05/">
     <Project Path="IsLeepYear/IsLeepYear.csproj" />
   </Folder>
+  <Folder Name="/06/">
+    <Project Path="SimplePayroll/SimplePayroll.csproj" />
+  </Folder>
   <Folder Name="/Shared/">
     <Project Path="Shared/Shared.csproj" />
   </Folder>
