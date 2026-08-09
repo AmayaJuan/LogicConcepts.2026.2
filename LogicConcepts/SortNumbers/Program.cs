@@ -1,5 +1,8 @@
 ﻿using Shared;
 
+var answer = String.Empty;
+var options = new List<String> { "s", "n" };
+
 do
 {
     Console.WriteLine("Ingrese 3 números diferentes...");
@@ -52,5 +55,11 @@ do
         }
     }
 
-} while (true);
+    do
+    {
+        answer = ConsoleExtension.GetValidOption("¿Desea continuar? (S/N)?: ", options);
+    } while (!options.Any(x => x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)));
 
+} while (answer!.Equals("s", StringComparison.CurrentCultureIgnoreCase));
+
+Console.WriteLine("Game Over");

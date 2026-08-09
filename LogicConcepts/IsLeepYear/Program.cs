@@ -1,5 +1,8 @@
 ﻿using Shared;
 
+var answer = string.Empty;
+var options = new List<string> { "s", "n" };
+
 do
 {
     var currentYear = DateTime.Now.Year;
@@ -42,5 +45,11 @@ do
         Console.WriteLine($"{year} NO {message} bisiesto");
     }
 
+    do
+    {
+        answer = ConsoleExtension.GetValidOption("¿Desea continuar? (S/N)?: ", options);
+    } while (!options.Any(x => x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)));
 
-} while (true);
+} while (answer!.Equals("s", StringComparison.CurrentCultureIgnoreCase));
+
+Console.WriteLine("Game Over");

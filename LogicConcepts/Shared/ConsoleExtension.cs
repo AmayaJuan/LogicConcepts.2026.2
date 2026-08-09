@@ -21,7 +21,6 @@ public static class ConsoleExtension
         if (options.Any(x => x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)))
         {
             return answer;
-
         }
 
         return null;

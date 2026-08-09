@@ -5,7 +5,7 @@ var options = new List<String> { "s", "n" };
 
 do
 {
-    var number = ConsoleExtension.GetInt("Ingrese un número entero diferente de cero: ");
+    var number = ConsoleExtension.GetInt("Ingrese un número entero: ");
     if (number == 0)
     {
         continue;
@@ -21,7 +21,7 @@ do
     }
     do
     {
-        answer = ConsoleExtension.GetValidOption("¿Desea continuar? (S/N): ", options);
+        answer = ConsoleExtension.GetValidOption("¿Desea continuar (S/N)?: ", options);
     } while (!options.Any(x => x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)));
 
 } while (answer!.Equals("s", StringComparison.CurrentCultureIgnoreCase));
