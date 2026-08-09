@@ -2,6 +2,9 @@
   <Folder Name="/01/">
     <Project Path="IsNumbertOddOrNot/IsNumbertOddOrNot.csproj" />
   </Folder>
+  <Folder Name="/02/">
+    <Project Path="TheGreathesNomber/TheGreathesNumber.csproj" />
+  </Folder>
   <Folder Name="/Shared/">
     <Project Path="Shared/Shared.csproj" />
   </Folder>
