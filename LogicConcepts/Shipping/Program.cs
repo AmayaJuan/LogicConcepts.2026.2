@@ -25,7 +25,7 @@ do
     decimal promotion = 0;
     if (discount == 0)
     {
-        promotion = CalculatePromotion(fare,isMonday, payMethod, value);
+        promotion = CalculatePromotion(fare, isMonday, payMethod, value);
     }
 
     Console.WriteLine($"Tarifa............................: {fare,20:C2}");
@@ -35,7 +35,7 @@ do
 
     do
     {
-        answer = ConsoleExtension.GetValidOption("¿Desea continuar? [S]i,[N]o?.......: ", options);
+        answer = ConsoleExtension.GetValidOption("¿Desea continuar? [S]i,[N]o?......: ", options);
     } while (!options.Any(x => x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)));
 
 } while (answer!.Equals("s", StringComparison.CurrentCultureIgnoreCase));
@@ -46,7 +46,7 @@ decimal CalculatePromotion(decimal fare, string isMonday, string payMethod, deci
 {
     if(isMonday.ToLower() == "s" && payMethod.ToLower() == "t")
     {
-        return fare * 0.05m;
+        return fare * 0.5m;
     }
     if (payMethod.ToLower() == "e" && value > 1000000m)
     {
@@ -58,7 +58,7 @@ decimal CalculatePromotion(decimal fare, string isMonday, string payMethod, deci
 
 decimal CalculateDiscount(decimal fare, decimal value)
 {
-    if (value > 300000m && value <= 600000m)
+    if (value >= 300000m && value <= 600000m)
     {
         return fare * 0.1m;
     }
@@ -66,7 +66,7 @@ decimal CalculateDiscount(decimal fare, decimal value)
     {
         return fare * 0.2m;
     }
-    if (value > 1000000m)
+    if (value >= 1000000m)
     {
         return fare * 0.3m;
     }
